@@ -1,37 +1,56 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Stranger Things</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome to Hawkins | Stranger Things</title>
 <style>
-body{margin:0;background:#0a0a0a;color:white;font-family:Arial;text-align:center}
-.top{background:#ffcc00;color:black;padding:8px;font-weight:bold;font-size:14px}
-h1{color:#ff0000;font-size:65px;letter-spacing:5px;margin:10px 0 0;text-shadow:0 0 25px red,0 0 50px red;animation:flicker 1.5s infinite}
-@keyframes flicker{0%,100%{opacity:1}10%{opacity:.2}20%{opacity:1}40%{opacity:.4}50%{opacity:1}70%{opacity:.6}80%{opacity:1}}
-.sub{color:#ffcc00;letter-spacing:4px;margin:10px}
-p{color:#ccc;padding:0 20px}
-.cards{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;padding:20px}
-.card{background:#1a0000;border:1px solid red;border-radius:10px;width:200px;padding:15px}
-.card h3{color:#ff5555;margin:5px 0}
-.card p{font-size:13px}
-button{background:transparent;color:red;border:1px solid red;padding:10px 20px;margin:10px;cursor:pointer;border-radius:20px}
-button:hover{background:red;color:black}
-.box{border:1px solid #ffcc00;margin:20px auto;padding:15px;width:80%;border-radius:10px}
+  @import url('https://fonts.googleapis.com/css2?family=Creepster&family=Inter:wght@400;700&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#050000;color:#fff;font-family:'Inter',sans-serif;overflow-x:hidden}
+  .top{background:#b40000;text-align:center;padding:8px;font-size:13px;letter-spacing:2px;font-weight:700}
+  .hero{min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;background:radial-gradient(circle at 50% 20%, #3a0000 0%, #050000 60%), url('https://images.unsplash.com/photo-1509557965875-b88c97052f0e?w=1600') center/cover;}
+  .small{letter-spacing:6px;color:#ff3b3b;font-size:14px;margin-bottom:10px}
+  h1{font-family:'Creepster',cursive;font-size:clamp(60px,12vw,140px);line-height:0.85;color:#fff;text-shadow:0 0 20px #ff0000, 0 0 50px #ff0000;}
+  h1 span{color:#ff0000}
+  .tag{margin-top:20px;font-size:18px;max-width:600px;color:#ddd}
+  .btns{margin-top:30px;display:flex;gap:15px;flex-wrap:wrap;justify-content:center}
+  .btn{padding:14px 28px;border-radius:50px;font-weight:700;text-decoration:none}
+  .red{background:#e50914;color:#fff}
+  .ghost{border:2px solid #fff;color:#fff}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:40px;max-width:1100px;margin:auto}
+  .card{background:#120000;border:1px solid #3a0000;border-radius:20px;padding:25px}
+  .card h3{color:#ff3b3b;margin-bottom:10px;font-size:22px}
+  .card p{color:#bbb;line-height:1.6}
+  .upside{background:#000;border-top:3px dashed #ff0000;padding:40px;text-align:center}
+  .upside h2{font-family:'Creepster',cursive;font-size:45px;color:#00e5ff;text-shadow:0 0 20px #00e5ff}
+  footer{text-align:center;padding:20px;color:#777;font-size:13px}
 </style>
 </head>
 <body>
 <div class="top">⚠️ HAWKINS, INDIANA - 1986 | DEMOGORGON SE BACH KE RAHO ⚠️</div>
-<h1>STRANGER<br>THINGS</h1>
-<p class="sub">FRIENDS DON'T LIE</p>
-<p>Will gayab hai, Lights jal rahi hain, aur Upside Down ka darwaza khul gaya hai. Kya tum Hawkins ko bacha sakte ho?</p>
-<button>Meet The Party</button>
-<button>Enter Upside Down</button>
-<div class="cards">
-<div class="card"><h3>Eleven</h3><p>Super powers wali larki. Eggo Waffles ki deewani. Mind se Demogorgon ko hara sakti hai.</p></div>
-<div class="card"><h3>Mike, Dustin & Lucas</h3><p>Hawkins ki sab se best party. D&D ke master, cycle gang, aur hamesha Will ko dhoondne wale.</p></div>
-<div class="card"><h3>Steve Harrington</h3><p>Pehle cool boy, ab sab ka babysitter. Bat se Demogorgon ko bhagata hai.</p></div>
-<div class="card"><h3>Demogorgon</h3><p>Upside Down ka monster. Phool jaisa munh, aur bohot bhoka. Is se door raho!</p></div>
-</div>
-<div class="box"><h3>Will Kahan Hai?</h3><p>Will gayab hai. Lights kabhi kabhi jalti hain. Aur Upside Down se kuch aa raha hai. Yahan website me tumhe us ka pata chalega.</p></div>
-<p style="font-size:12px;color:#888">Ye website Maria ne banayi hai | GitHub + Jenkins + Docker se deploy hui hai</p>
+<section class="hero">
+  <div class="small">NETFLIX • HAWKINS LAB • UPSIDE DOWN</div>
+  <h1>STRANGER<br><span>THINGS</span></h1>
+  <p class="tag">Will gayab hai. Lights jal-bujh rahi hain. Aur Upside Down se kuch aa raha hai... Kya tum Eleven ke sath mil kar Hawkins ko bacha sakte ho?</p>
+  <div class="btns">
+    <a class="btn red" href="#chars">Meet The Party 🎲</a>
+    <a class="btn ghost" href="#upside">Enter Upside Down 👻</a>
+  </div>
+</section>
+
+<section class="cards" id="chars">
+  <div class="card"><h3>Eleven 👧</h3><p>Super powers wali larki. Eggo Waffles ki deewani. Mind se Demogorgon ko hara sakti hai.</p></div>
+  <div class="card"><h3>Mike, Dustin & Lucas 🧢</h3><p>Hawkins ki sab se best party. D&D ke master, cycle gang, aur hamesha Will ko dhoondne wale.</p></div>
+  <div class="card"><h3>Steve Harrington 💇‍♂️</h3><p>Pehle cool boy, ab sab ka babysitter. Bat le kar Demodogs se larta hai.</p></div>
+  <div class="card"><h3>Demogorgon 👹</h3><p>Upside Down ka monster. Phool jaisa munh, aur bohat bhook. Is se door raho!</p></div>
+</section>
+
+<section class="upside" id="upside">
+  <h2>WELCOME TO THE UPSIDE DOWN</h2>
+  <p style="margin-top:15px;color:#aaa">Yahan sab ulta hai. Thand hai, andhera hai, aur hawa me ash ur raha hai.<br>Ye website GitHub + Jenkins + Docker se khud deploy hui hai.</p>
+  <p style="margin-top:20px;font-size:28px">🔦 🧇 🚲 🧠 👻</p>
+</section>
+<footer>Made by Maria | CI/CD Pipeline Project | Hawkins, Indiana - 1986</footer>
 </body>
 </html>
